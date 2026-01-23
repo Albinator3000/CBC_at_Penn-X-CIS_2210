@@ -6,6 +6,8 @@ A visual demonstration of search algorithms solving mazes for CIS 2210.
 
 Watch BFS, DFS, and A* race to solve the same maze side-by-side in an interactive web application. See how each algorithm explores differently and why A* is often the most efficient.
 
+![Demo Visual](Demo_Visual.png)
+
 | Algorithm | Strategy | Optimal? |
 |-----------|----------|----------|
 | BFS | Explore level by level | Yes |
