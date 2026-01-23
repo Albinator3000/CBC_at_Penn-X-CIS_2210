@@ -1,4 +1,4 @@
-# Maze Solver Visualization Demo
+# Maze Solver Visualization: A*, BFS, DFS w/ Graph Class
 
 A visual demonstration of search algorithms solving mazes for CIS 2210.
 
